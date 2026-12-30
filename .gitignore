@@ -1,0 +1,47 @@
+# 运行数据、上传文件和数据库备份
+/data/
+/backups/
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Python 缓存、虚拟环境和构建产物
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+/env/
+/build/
+/dist/
+*.egg-info/
+
+# 本地配置，保留可提交的环境变量示例
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# 测试、静态检查和运行日志
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+/logs/
+*.log
+*.log.*
+*.pid
+
+# 编辑器和系统临时文件
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
